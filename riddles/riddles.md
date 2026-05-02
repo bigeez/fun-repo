@@ -6,3 +6,10 @@
 
 **A:** An echo.
 
+
+## Riddle 2
+
+**Q:** The more you take, the more you leave behind. What am I?
+
+**A:** Footsteps.
+
