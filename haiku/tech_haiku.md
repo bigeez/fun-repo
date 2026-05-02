@@ -27,3 +27,10 @@ While true do sleep now
 The server hums endlessly
 CPU is sad
 
+
+## Meeting at Nine
+
+Could have been email
+Forty minutes no outcome
+Synergy achieved
+
