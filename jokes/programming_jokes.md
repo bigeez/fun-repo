@@ -24,3 +24,8 @@
 
 > A programmer's wife says: Go get a gallon of milk, and if they have eggs get a dozen. He came home with 12 gallons of milk.
 
+
+## Joke 6
+
+> There are 10 types of people: those who understand binary and those who do not.
+
