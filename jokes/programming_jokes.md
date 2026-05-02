@@ -49,3 +49,8 @@
 
 > Why do Python programmers wear glasses? Because they cannot C.
 
+
+## Joke 11
+
+> An SEO expert walks into a bar, bars, pub, public house, Irish pub, drinks, beer...
+
