@@ -6,3 +6,10 @@ Code compiles at last
 One test fails in the night watch
 Stack trace speaks in tongues
 
+
+## Git Blame
+
+Who wrote this dark mess
+Git blame reveals the truth now
+It was me. I did.
+
