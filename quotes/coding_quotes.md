@@ -44,3 +44,8 @@
 
 > "Before software can be reusable it first has to be usable." - Ralph Johnson
 
+
+## Quote 10
+
+> "Make it work, make it right, make it fast." - Kent Beck
+
