@@ -14,3 +14,8 @@ The first 1GB hard disk drive weighed over 500 lbs and cost 40,000 dollars in 19
 
 The average smartphone today is more powerful than all of NASA's computers combined during the Apollo era.
 
+
+## Fact 4
+
+Email existed before the World Wide Web.
+
