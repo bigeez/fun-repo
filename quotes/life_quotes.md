@@ -14,3 +14,8 @@
 
 > "The only way to do great work is to love what you do." - Steve Jobs
 
+
+## Quote 4
+
+> "In three words I can sum up everything I have learned about life: it goes on." - Robert Frost
+
