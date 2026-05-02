@@ -4,3 +4,8 @@
 
 The first computer bug was an actual bug - a moth found in a Harvard Mark II relay in 1947.
 
+
+## Fact 2
+
+The first 1GB hard disk drive weighed over 500 lbs and cost 40,000 dollars in 1980.
+
