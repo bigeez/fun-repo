@@ -39,3 +39,8 @@
 
 > "Simplicity is the soul of efficiency." - Austin Freeman
 
+
+## Quote 9
+
+> "Before software can be reusable it first has to be usable." - Ralph Johnson
+
