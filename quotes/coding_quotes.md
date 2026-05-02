@@ -34,3 +34,8 @@
 
 > "The most important property of a program is whether it accomplishes the intention of its user." - C.A.R. Hoare
 
+
+## Quote 8
+
+> "Simplicity is the soul of efficiency." - Austin Freeman
+
