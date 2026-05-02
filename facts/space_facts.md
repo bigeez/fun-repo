@@ -19,3 +19,8 @@ The Milky Way galaxy contains an estimated 100 to 400 billion stars.
 
 If you removed all the empty space from atoms in the human body, all of humanity would fit in a sugar cube.
 
+
+## Fact 5
+
+Saturn's rings are only about 10 meters thick on average, despite spanning hundreds of thousands of kilometers.
+
