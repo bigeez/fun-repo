@@ -48,3 +48,10 @@
 
 **A:** A stamp.
 
+
+## Riddle 8
+
+**Q:** I have branches but no fruit, trunk, or leaves. What am I?
+
+**A:** A bank.
+
