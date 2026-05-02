@@ -19,3 +19,8 @@
 
 > "Code is like humor. When you have to explain it, it is bad." - Cory House
 
+
+## Quote 5
+
+> "Fix the cause, not the symptom." - Steve Maguire
+
