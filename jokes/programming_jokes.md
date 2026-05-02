@@ -44,3 +44,8 @@
 
 > A byte walks into a bar looking pale. Bartender: What is wrong? Byte: I had a bit removed.
 
+
+## Joke 10
+
+> Why do Python programmers wear glasses? Because they cannot C.
+
