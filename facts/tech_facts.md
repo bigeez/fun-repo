@@ -24,3 +24,8 @@ Email existed before the World Wide Web.
 
 The original name for Windows was Interface Manager.
 
+
+## Fact 6
+
+About 90 percent of the world's currency exists only digitally.
+
