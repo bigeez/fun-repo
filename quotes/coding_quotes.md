@@ -14,3 +14,8 @@
 
 > "Always code as if the person who ends up maintaining your code is a violent psychopath who knows where you live." - John Woods
 
+
+## Quote 4
+
+> "Code is like humor. When you have to explain it, it is bad." - Cory House
+
