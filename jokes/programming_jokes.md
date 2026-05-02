@@ -59,3 +59,8 @@
 
 > I would tell you a UDP joke but you might not get it.
 
+
+## Joke 13
+
+> Debugging: being the detective in a crime movie where you are also the murderer.
+
