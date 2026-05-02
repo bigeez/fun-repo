@@ -29,3 +29,8 @@
 
 > There are 10 types of people: those who understand binary and those who do not.
 
+
+## Joke 7
+
+> Why did the programmer quit his job? Because he did not get arrays.
+
