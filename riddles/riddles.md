@@ -27,3 +27,10 @@
 
 **A:** A keyboard.
 
+
+## Riddle 5
+
+**Q:** I am not alive, but I can grow. I do not have lungs, but I need air. Water kills me. What am I?
+
+**A:** Fire.
+
