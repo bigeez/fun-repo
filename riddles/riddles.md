@@ -13,3 +13,10 @@
 
 **A:** Footsteps.
 
+
+## Riddle 3
+
+**Q:** I have cities but no houses, mountains but no trees, water but no fish. What am I?
+
+**A:** A map.
+
