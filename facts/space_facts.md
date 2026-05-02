@@ -14,3 +14,8 @@ Neutron stars are so dense that a teaspoon of one would weigh about 10 million t
 
 The Milky Way galaxy contains an estimated 100 to 400 billion stars.
 
+
+## Fact 4
+
+If you removed all the empty space from atoms in the human body, all of humanity would fit in a sugar cube.
+
