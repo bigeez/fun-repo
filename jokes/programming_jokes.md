@@ -64,3 +64,8 @@
 
 > Debugging: being the detective in a crime movie where you are also the murderer.
 
+
+## Joke 14
+
+> The best thing about a Boolean is that even if you are wrong, you are only off by a bit.
+
