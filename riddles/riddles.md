@@ -34,3 +34,10 @@
 
 **A:** Fire.
 
+
+## Riddle 6
+
+**Q:** What has one eye but cannot see?
+
+**A:** A needle.
+
