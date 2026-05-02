@@ -19,3 +19,8 @@
 
 > How many programmers does it take to change a light bulb? None, that is a hardware problem.
 
+
+## Joke 5
+
+> A programmer's wife says: Go get a gallon of milk, and if they have eggs get a dozen. He came home with 12 gallons of milk.
+
