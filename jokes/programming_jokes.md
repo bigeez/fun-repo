@@ -69,3 +69,8 @@
 
 > The best thing about a Boolean is that even if you are wrong, you are only off by a bit.
 
+
+## Joke 15
+
+> Documentation is like sex: when it is good, it is very good; when it is bad, it is better than nothing.
+
