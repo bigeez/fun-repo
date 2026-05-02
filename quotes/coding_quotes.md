@@ -29,3 +29,8 @@
 
 > "Optimism is an occupational hazard of programming; feedback is the treatment." - Kent Beck
 
+
+## Quote 7
+
+> "The most important property of a program is whether it accomplishes the intention of its user." - C.A.R. Hoare
+
