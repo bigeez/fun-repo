@@ -39,3 +39,8 @@
 
 > To understand recursion, you must first understand recursion.
 
+
+## Joke 9
+
+> A byte walks into a bar looking pale. Bartender: What is wrong? Byte: I had a bit removed.
+
