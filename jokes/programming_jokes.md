@@ -34,3 +34,8 @@
 
 > Why did the programmer quit his job? Because he did not get arrays.
 
+
+## Joke 8
+
+> To understand recursion, you must first understand recursion.
+
