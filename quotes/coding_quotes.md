@@ -9,3 +9,8 @@
 
 > "First, solve the problem. Then, write the code." - John Johnson
 
+
+## Quote 3
+
+> "Always code as if the person who ends up maintaining your code is a violent psychopath who knows where you live." - John Woods
+
