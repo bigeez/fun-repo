@@ -20,3 +20,10 @@ Friday afternoon
 Push to prod, what could go wrong
 Everything. All things.
 
+
+## The Loop
+
+While true do sleep now
+The server hums endlessly
+CPU is sad
+
