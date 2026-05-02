@@ -55,3 +55,10 @@
 
 **A:** A bank.
 
+
+## Riddle 9
+
+**Q:** The more you take away from me, the larger I become. What am I?
+
+**A:** A hole.
+
