@@ -13,3 +13,10 @@ Who wrote this dark mess
 Git blame reveals the truth now
 It was me. I did.
 
+
+## Deployment Day
+
+Friday afternoon
+Push to prod, what could go wrong
+Everything. All things.
+
