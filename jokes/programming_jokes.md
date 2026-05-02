@@ -9,3 +9,8 @@
 
 > A SQL query walks into a bar and asks two tables: Can I join you?
 
+
+## Joke 3
+
+> Why do Java developers wear glasses? Because they do not C#.
+
