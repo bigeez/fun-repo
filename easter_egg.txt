@@ -1,0 +1,7 @@
+﻿Congratulations! You found the easter egg.
+
+Here is a secret: the first programmer was Ada Lovelace (1815-1852).
+She wrote the first algorithm intended for a machine - over 100 years
+before the first modern computer was built.
+
+You are now officially a fun-repo archaeologist.
