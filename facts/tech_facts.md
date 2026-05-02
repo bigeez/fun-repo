@@ -9,3 +9,8 @@ The first computer bug was an actual bug - a moth found in a Harvard Mark II rel
 
 The first 1GB hard disk drive weighed over 500 lbs and cost 40,000 dollars in 1980.
 
+
+## Fact 3
+
+The average smartphone today is more powerful than all of NASA's computers combined during the Apollo era.
+
