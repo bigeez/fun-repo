@@ -55,3 +55,10 @@ Coffee number three
 Fingers fly across keyboard
 Ship it push deploy
 
+
+## The README
+
+No one reads the docs
+Yet everyone complains loud
+Write it anyway
+
