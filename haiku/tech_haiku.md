@@ -34,3 +34,10 @@ Could have been email
 Forty minutes no outcome
 Synergy achieved
 
+
+## Dark Mode
+
+Eyes burned by white light
+I switched to dark mode at last
+Peace in the darkness
+
