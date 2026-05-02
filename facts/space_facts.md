@@ -24,3 +24,8 @@ If you removed all the empty space from atoms in the human body, all of humanity
 
 Saturn's rings are only about 10 meters thick on average, despite spanning hundreds of thousands of kilometers.
 
+
+## Fact 6
+
+There is a giant cloud of alcohol in space (Sagittarius B2) - about 10 billion billion billion liters of it.
+
