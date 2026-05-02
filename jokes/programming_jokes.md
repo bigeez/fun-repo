@@ -14,3 +14,8 @@
 
 > Why do Java developers wear glasses? Because they do not C#.
 
+
+## Joke 4
+
+> How many programmers does it take to change a light bulb? None, that is a hardware problem.
+
