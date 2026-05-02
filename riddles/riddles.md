@@ -41,3 +41,10 @@
 
 **A:** A needle.
 
+
+## Riddle 7
+
+**Q:** What can travel around the world while staying in a corner?
+
+**A:** A stamp.
+
