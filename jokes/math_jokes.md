@@ -9,3 +9,8 @@
 
 > Parallel lines have so much in common. It is a shame they will never meet.
 
+
+## Joke 3
+
+> Why did the obtuse angle go to the beach? Because it was over 90 degrees.
+
