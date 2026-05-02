@@ -62,3 +62,10 @@ No one reads the docs
 Yet everyone complains loud
 Write it anyway
 
+
+## Four Oh Four
+
+Page was here before
+Now only void remains friend
+The link is now dead
+
