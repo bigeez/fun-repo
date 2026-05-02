@@ -24,3 +24,8 @@
 
 > "Fix the cause, not the symptom." - Steve Maguire
 
+
+## Quote 6
+
+> "Optimism is an occupational hazard of programming; feedback is the treatment." - Kent Beck
+
