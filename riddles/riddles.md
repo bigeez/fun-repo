@@ -20,3 +20,10 @@
 
 **A:** A map.
 
+
+## Riddle 4
+
+**Q:** What has keys but no locks, space but no room, and you can enter but cannot go inside?
+
+**A:** A keyboard.
+
